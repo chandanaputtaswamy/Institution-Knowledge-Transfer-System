@@ -1,0 +1,100 @@
+INSTITUTIONAL KNOWLEDGE DATABASE - SAMPLE DOCUMENT
+
+=== COMPANY POLICIES ===
+
+1. EMPLOYEE HANDBOOK OVERVIEW
+This document outlines the core policies and procedures for all employees at our organization. It is important that all staff members familiarize themselves with these policies.
+
+2. WORK HOURS AND ATTENDANCE
+- Standard work hours are 9:00 AM to 5:00 PM, Monday through Friday
+- Employees are entitled to one hour lunch break
+- Flexible working arrangements must be approved by department heads
+- All absences should be reported to HR within 2 hours of start time
+- Excessive absenteeism may result in disciplinary action
+
+3. LEAVE POLICIES
+Annual Leave: Employees receive 20 days of annual leave per calendar year
+Sick Leave: Employees are entitled to 10 days of sick leave per year
+Bereavement Leave: Up to 5 days for immediate family members
+Maternity/Paternity Leave: 12 weeks paid leave
+
+4. SALARY AND COMPENSATION
+- Salaries are reviewed annually in December
+- Performance bonuses are allocated based on quarterly evaluations
+- Employees in development roles receive professional development allowance
+- Overtime is compensated at 1.5x hourly rate
+
+5. HEALTH AND SAFETY
+- All employees must undergo safety training during onboarding
+- Emergency exits must be kept clear at all times
+- First aid kits are located on each floor
+- Any workplace injuries must be reported immediately to Health and Safety Officer
+
+6. CODE OF CONDUCT
+- Professional behavior is expected at all times
+- Harassment and discrimination will not be tolerated
+- Confidential information must not be disclosed
+- Conflicting interest must be declared and managed appropriately
+- Social media representations should maintain professional standards
+
+7. PERFORMANCE MANAGEMENT
+- Annual performance reviews are conducted in November
+- Employees receive feedback throughout the year
+- Performance improvement plans may be implemented for underperforming staff
+- Promotion decisions are based on merit and experience
+
+8. PROFESSIONAL DEVELOPMENT
+- All employees have access to training budget of $2,000 per year
+- Online courses are encouraged and supported
+- Conference attendance is approved by department heads
+- Mentorship programs are available for career development
+
+9. BENEFITS PACKAGE
+- Health insurance coverage starts on day 1
+- Dental and vision insurance available
+- 401(k) retirement plan with company match of up to 5%
+- Life insurance coverage at 2x annual salary
+- Employee assistance program available 24/7
+
+10. TERMINATION PROCEDURES
+- Two weeks notice is required for resignation
+- Severance packages vary by tenure
+- Exit interviews are mandatory
+- Final paychecks include accrued leave compensation
+
+=== TECHNICAL STANDARDS ===
+
+11. IT SECURITY POLICY
+- Strong password policy: minimum 12 characters with mixed case and numbers
+- Two-factor authentication required for all corporate accounts
+- VPN must be used for remote work
+- Software licenses must be properly registered
+- Unauthorized access is prohibited
+
+12. COMMUNICATION PROTOCOLS
+- Email is the primary communication channel for official matters
+- Response time targets: 24 hours for non-urgent emails
+- Slack can be used for informal communication
+- Monthly all-hands meetings are mandatory
+- Team meetings should be documented
+
+13. DATA PROTECTION
+- GDPR compliance is mandatory for all staff
+- Customer data must be encrypted
+- Backups are performed daily
+- Data deletion requests must be processed within 30 days
+- Privacy incident must be reported immediately to IT Security
+
+=== CONTACT INFORMATION ===
+
+Human Resources: hr@company.com | Extension: 2001
+Information Technology: it-support@company.com | Extension: 2050
+Accounting: accounting@company.com | Extension: 2100
+Health and Safety: safety@company.com | Extension: 2150
+Executive Office: exec@company.com | Extension: 1000
+
+For emergency situations, dial extension 911
+
+---
+Document last updated: March 2024
+Version: 2.5
